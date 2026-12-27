@@ -582,7 +582,7 @@ jobs:
       # where a separate step imports the certificate into the machine store and
       # Tauri finds it through bundle.windows.certificateThumbprint. Listing
       # them here only made them look load bearing.
-      - uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # action-v0.6.2, 2026-03-14
+      - uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # action-v0.6.2, 2026-03-14
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
